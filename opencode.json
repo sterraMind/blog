@@ -1,0 +1,44 @@
+{
+    "mcp": {
+        "hugo": {
+            "enabled": true,
+            "command": "uv",
+            "args": [
+                "tool",
+                "run",
+                "--from",
+                "git+https://github.com/SunnyCloudYang/hugo-mcp",
+                "main.py"
+            ]
+        }
+    },
+    "lsp": {
+        "html": {
+            "enabled": true,
+            "command": "pnpm",
+            "args": [
+                "dlx",
+                "@vscode/html-languageserver",
+                "--stdio"
+            ]
+        },
+        "yaml": {
+            "enabled": true,
+            "command": "pnpm",
+            "args": [
+                "dlx",
+                "yaml-language-server",
+                "--stdio"
+            ]
+        },
+        "markdown": {
+            "enabled": true,
+            "command": "pnpm",
+            "args": [
+                "dlx",
+                "marksman",
+                "server"
+            ]
+        }
+    }
+}
